@@ -1,0 +1,52 @@
+:root {
+  --wrapper-width: 320px;
+  --wrapper-height: var(--wrapper-width);
+  --dot-width: 16px;
+  --wr-color: #333;
+}
+
+body {
+  background: #222;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  color: #fff;
+}
+
+.wrapper {
+  width: var(--wrapper-width);
+  height: var(--wrapper-height);
+  margin: 20px auto;
+  background: var(--wr-color) url(https://image.ibb.co/n0M0cQ/red90x90.jpg) no-repeat;
+  background-position: 50% 50%;
+  position: relative;
+}
+
+.controls {
+  width: var(--wrapper-width);
+  margin: 10px auto;
+}
+
+label {
+  display: block;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#h1-x, #h1-y {
+  text-align: center;
+  margin: 5px 0;
+}
+
+.dot {
+  width: var(--dot-width);
+  height: var(--dot-width);
+  background: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: calc(var(--dot-width)/-2);
+  left: calc(var(--dot-width)/-2);
+}
+
+input[type="range"] {
+  width: 80%;
+}
